@@ -1,0 +1,80 @@
+FOUR CHATGPT SOP PROMPTS
+Transcribed from slides 17–19 of the supplied GradPath USA SOP guide video.
+
+PROMPT 1 — ANALYZE MY ACADEMIC PROFILE FIRST
+
+I am preparing an application for graduate studies in the United States. I will provide my CV, academic background, relevant projects, research experiences, skills, and career goals.
+
+Analyze my profile carefully and identify:
+
+1. My strongest academic qualifications.
+2. Relevant coursework and subject knowledge.
+3. Research and project experiences.
+4. My actual contribution to each experience.
+5. Technical and analytical skills.
+6. Experiences relevant to my intended graduate specialization.
+7. My potential research interests.
+8. My short-term and long-term career goals.
+
+Do not write the SOP yet.
+First, identify the strongest points that should be included in my SOP.
+Highlight missing information and ask me relevant questions before proceeding.
+
+Do not invent or exaggerate any experience, achievement, or qualification.
+
+PROMPT 2 — DEVELOP MY SOP ACCORDING TO OFFICIAL REQUIREMENTS
+
+I am applying for an MS/PhD program at a university in the United States. Using my academic profile and the official SOP instructions provided below, help me develop a personalized Statement of Purpose.
+
+First, analyze the application prompt and identify every question or requirement that must be addressed. Then:
+
+1. Create a structured SOP outline.
+2. Assign my most relevant academic experiences to the appropriate sections.
+3. Connect my previous preparation with my current research interests.
+4. Explain my motivation for graduate study.
+5. Develop a clear and realistic academic direction.
+6. Suggest how to demonstrate program fit.
+7. Connect the degree with my future goals.
+
+Follow the exact word limit and formatting requirements.
+Use clear, professional, natural academic English. Avoid unnecessary complexity, repetition, generic statements, and exaggerated claims.
+Do not invent any achievements, research experiences, publications, or personal details.
+Ask me questions if essential information is missing.
+
+INPUTS
+University: [University Name]
+Program: [MS/PhD Program Name]
+Official SOP Prompt: [Paste Here]
+Word Limit: [Enter Limit]
+My CV & Profile: [Provide Information]
+
+PROMPT 3 — UNIVERSITY-SPECIFIC
+
+Review the official website of [University Name] and its [Program Name].
+
+Compare the program's curriculum, research areas, faculty expertise, research facilities, and academic opportunities with my academic background and career goals.
+
+- Identify 3–5 specific program features that genuinely align with my interests.
+- Provide reliable official sources and links for every important university-specific claim.
+
+Then suggest a concise, personalized 'Why This University?' section for my SOP.
+
+Do not invent courses, research facilities, faculty interests, or opportunities.
+Do not use generic statements about university reputation.
+
+PROMPT 4 — PROFESSOR / RESEARCH
+
+Review the official faculty profile and selected recent research publications of Professor [Name] at [University Name].
+
+Analyze:
+1. Their major research interests
+2. Relevant recent research themes
+3. Research topics that overlap with my academic background
+4. My actual preparation for these research areas
+5. Potential research directions I may wish to explore
+
+Suggest how I can explain this research alignment in my SOP.
+
+Use verified information and provide official sources.
+Do not exaggerate my expertise or claim that the professor has agreed to supervise me.
+Do not assume the professor is recruiting students unless confirmed.
